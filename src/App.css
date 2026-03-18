@@ -1,0 +1,132 @@
+.app-container {
+  overflow-x: hidden;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.text-primary-custom {
+  color: var(--primary-color) !important;
+}
+
+.bg-secondary-custom {
+  background-color: var(--secondary-bg) !important;
+}
+
+.line-through-custom {
+  position: relative;
+  display: inline-block;
+}
+
+.line-through-custom::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 8px;
+  background-color: rgba(255, 74, 62, 0.15); /* Primary tint on light theme */
+  transform: translateY(-50%) rotate(-4deg);
+}
+
+.program-card {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid var(--border-light) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.program-card:hover {
+  border-bottom-color: var(--primary-color) !important;
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.letter-spacing-2 {
+  letter-spacing: 2px;
+}
+
+.hover-primary {
+  transition: color 0.3s ease;
+}
+
+.hover-primary:hover {
+  color: var(--primary-color) !important;
+}
+
+/* Modal adjustments for Bright Theme */
+.modal-content-light {
+  background-color: var(--bg-color) !important;
+  color: var(--text-dark) !important;
+  border-radius: 16px !important;
+  border: 1px solid var(--border-light) !important;
+}
+
+.btn-close-dark {
+  filter: none !important;
+}
+
+.modal-header-light {
+  border-bottom: 1px solid var(--border-light) !important;
+}
+
+.modal-footer-light {
+  border-top: 1px solid var(--border-light) !important;
+}
+
+.shadow-text {
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.first-letter-highlight::first-letter {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  float: left;
+  line-height: 1;
+  padding-right: 12px;
+  margin-top: 4px;
+}
+
+.border-dashed-primary {
+  border: 2px dashed var(--primary-color);
+}
+
+.user-nav-dropdown .dropdown-toggle::after {
+  color: var(--primary-color) !important;
+  vertical-align: 0.255em;
+  margin-left: 0.5em;
+}
+
+.user-nav-dropdown .dropdown-menu {
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  padding: 10px;
+  background-color: var(--bg-color);
+}
+
+.user-nav-dropdown .dropdown-item {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.user-nav-dropdown .dropdown-item:hover {
+  background-color: var(--secondary-bg);
+  color: var(--primary-color);
+}
+
+.bg-light-section {
+  background-color: #f1f5f9;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
